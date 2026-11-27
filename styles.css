@@ -85,13 +85,19 @@ a:hover{
 
 }
 
+.servicePara{
+  /* font-size: small; */
+  font-size: clamp(.5rem, 1.0vw + .7rem, 2.0rem);
+
+}
+
 
 .servicesContainer{
-    /* outline: 2px solid lime; */
+    outline: 2px solid lime;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
-    /* align-items: center; */
+    align-items: center;
     width: 90%;
     margin: auto;
     
@@ -143,7 +149,7 @@ a:hover{
     flex-direction: column;
     /* outline: 2px solid white; */
     /* background-color: white; */
-    width: 40%;
+    /* width: 40%; */
     justify-content: center;
     align-items: center;
     font-size: xx-large;
@@ -178,6 +184,20 @@ a:hover{
     padding-left: 8%;
     padding-right: 8%;
 }
+
+.commitment{
+      display: flex;
+      flex-direction: column;
+      /* border: 2px solid blue; */
+      align-items: center;
+      justify-content: center;
+      margin: auto;
+      padding-left: 8%;
+      padding-right: 8%;
+      padding-top: 3%;
+      padding-bottom: 3%;
+      font-size: clamp(.5rem, 1.0vw + .7rem, 1.5rem);
+    }
 
 main{
     flex: 1; /* This makes the main content area grow and fill the space between the header and footer */
@@ -329,6 +349,17 @@ footer a:hover{
     padding: 5%;
 }
 
+.aboutSection{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* border: 2px solid lawngreen; */
+  font-size: clamp(.5rem, 1.0vw + .7rem, 2.0rem);
+  text-align: center;
+  margin: auto;
+}
+
 .aboutLogoPic{
   /* outline: 2px solid blue; */
   /* width: 500px; */
@@ -341,6 +372,13 @@ footer a:hover{
   width: 50%;
   height: auto;
 
+}
+
+.aboutLogoPicc{
+  /* border: 2px solid yellow; */
+   /* width: 40%; */
+      height: auto;
+      margin: auto;
 }
 
 .aboutUS{
@@ -514,12 +552,14 @@ label{
      .aboutLogoPic{
         width: 70%;
         height: auto;
+        /* border: 2px solid red; */
     } 
 
     .aboutLogoPicc{
-      width: 60%;
+      width: 50%;
       height: auto;
       margin: auto;
+      /* border: 2px solid red; */
     }
 
     ul li{
@@ -540,6 +580,10 @@ label{
       justify-content: center;
       align-items: center;
       /* border: 2px solid greenyellow; */
+    }
+    .formContainer label{
+      align-items: flex-start;
+      justify-content: start;
     }
 
    #fname, #email{
@@ -627,6 +671,7 @@ label{
       width: 70%;
       height: auto;
       margin: auto;
+      /* border: 2px solid blue; */
     }
 
     .aboutHeader{
@@ -798,9 +843,10 @@ label{
       font-size: xx-large;
     }
 
-    .servicePara{
+
+    /* .servicePara{
       font-size: x-large;
-    }
+    } */
 
     .servicesText li{
     font-size: large;
@@ -980,9 +1026,9 @@ footer{
       font-size: x-large;
     }
 
-    .servicePara{
+    /* .servicePara{
       font-size: large;
-    }
+    } */
 }
 
 @media (max-width: 445px) {
