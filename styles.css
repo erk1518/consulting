@@ -99,7 +99,7 @@ a:hover{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 70%;
+    width: 80%;
     margin: auto;
     font-size: clamp(.5rem, 1.0vw + .7rem, 2.0rem);
     
@@ -966,6 +966,7 @@ footer{
   .servicesContainer{
       flex-direction: column;
       align-items: center;
+      width: 100%;
     }
 
     .servicesText{
